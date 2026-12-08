@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tableau de bord administrateur | Light of Knowledge Institute France</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/dashboard.css" />
+  </head>
+
+  <body class="dashboard">
+    <a class="dashboard-skip" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <div class="header-container">
+        <a href="../index.html" class="site-logo-link">
+          <img src="../images/logo-transparent.png" alt="Light of Knowledge Institute, accueil" class="site-logo" />
+        </a>
+        <div class="dashboard-header-actions">
+          <a class="button button-secondary" href="../professeur/dashboard.html">Espace professeur</a>
+          <a class="navigation-link" href="../connexion.html">Déconnexion (maquette)</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenu" tabindex="-1">
+      <div class="page-header dashboard-banner">
+        <div class="section-container">
+          <p class="page-subtitle">Administration</p>
+          <h1 class="page-title">Tableau de bord administrateur</h1>
+          <p class="page-description">Comptes, inscriptions et organisation des formations.</p>
+        </div>
+      </div>
+
+      <div class="section-container dashboard-layout">
+        <nav class="dashboard-nav" aria-label="Navigation de l’espace administration">
+          <ul>
+            <li><a class="navigation-link" href="#vue-generale">Vue d’ensemble</a></li>
+            <li><a class="navigation-link" href="#inscriptions">Inscriptions</a></li>
+            <li><a class="navigation-link" href="#utilisateurs">Utilisateurs</a></li>
+            <li><a class="navigation-link" href="#professeurs">Professeurs</a></li>
+            <li><a class="navigation-link" href="#eleves">Élèves</a></li>
+            <li><a class="navigation-link" href="#formations">Formations</a></li>
+            <li><a class="navigation-link" href="#classes">Classes et cours</a></li>
+          </ul>
+        </nav>
+
+        <div class="dashboard-content">
+          <section class="dashboard-panel" id="vue-generale" aria-labelledby="vue-generale-titre">
+            <h2 id="vue-generale-titre">Vue d’ensemble</h2>
+            <div class="dashboard-grid">
+              <article class="dashboard-card">
+                <h3>Utilisateurs</h3>
+                <p class="dashboard-stat">3</p>
+              </article>
+              <article class="dashboard-card">
+                <h3>Formations</h3>
+                <p class="dashboard-stat">3</p>
+              </article>
+              <article class="dashboard-card">
+                <h3>Inscriptions en attente</h3>
+                <p class="dashboard-stat">1</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="inscriptions" aria-labelledby="inscriptions-titre">
+            <h2 id="inscriptions-titre">Gestion des inscriptions</h2>
+            <p>Les boutons illustrent les actions de gestion. Ils sont désactivés dans cette maquette.</p>
+            <div class="dashboard-table" tabindex="0" role="region" aria-label="Demandes fictives">
+              <table>
+                <caption>Demandes fictives</caption>
+                <thead>
+                  <tr><th scope="col">Élève</th><th scope="col">Formation</th><th scope="col">Statut</th><th scope="col">Actions</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Élève de démonstration A</th>
+                    <td>Les Essentiels de l’Islam — Option 1</td>
+                    <td><span class="dashboard-status dashboard-status--pending">En attente</span></td>
+                    <td><div class="dashboard-actions"><button class="button button-secondary" type="button" disabled>Valider</button> <button class="button button-secondary" type="button" disabled>Annuler</button></div></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Élève de démonstration B</th>
+                    <td>Les Essentiels de l’Islam — Option 2</td>
+                    <td><span class="dashboard-status dashboard-status--available">Validée</span></td>
+                    <td><button class="button button-secondary" type="button" disabled>Annuler</button></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Élève de démonstration B</th>
+                    <td>Les Essentiels de l’Islam — Option 1</td>
+                    <td><span class="dashboard-status dashboard-status--closed">Annulée</span></td>
+                    <td>—</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="utilisateurs" aria-labelledby="utilisateurs-titre">
+            <h2 id="utilisateurs-titre">Gestion des utilisateurs</h2>
+            <div class="dashboard-table" tabindex="0" role="region" aria-label="Comptes de démonstration">
+              <table>
+                <caption>Comptes de démonstration</caption>
+                <thead>
+                  <tr><th scope="col">Compte</th><th scope="col">Rôles</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Compte de démonstration</th>
+                    <td>Administrateur et professeur</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Élève de démonstration A</th>
+                    <td>Élève</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Élève de démonstration B</th>
+                    <td>Élève</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="dashboard-actions"><button class="button button-secondary" type="button" disabled>Ajouter un utilisateur</button></div>
+          </section>
+
+          <section class="dashboard-panel" id="professeurs" aria-labelledby="professeurs-titre">
+            <h2 id="professeurs-titre">Gestion des professeurs</h2>
+            <p>Le compte de démonstration enseigne dans les groupes Caractère islamique A et Essentiels B.</p>
+            <a class="button button-secondary" href="#classes">Voir les classes</a> <button class="button button-secondary" type="button" disabled>Attribuer une classe</button>
+          </section>
+
+          <section class="dashboard-panel" id="eleves" aria-labelledby="eleves-titre">
+            <h2 id="eleves-titre">Gestion des élèves</h2>
+            <p>Deux comptes élèves figurent dans les demandes de démonstration.</p>
+            <a class="button button-secondary" href="#inscriptions">Voir les inscriptions</a>
+          </section>
+
+          <section class="dashboard-panel" id="formations" aria-labelledby="formations-titre">
+            <h2 id="formations-titre">Gestion des formations</h2>
+            <div class="dashboard-table" tabindex="0" role="region" aria-label="Offres du catalogue">
+              <table>
+                <caption>Offres du catalogue</caption>
+                <thead>
+                  <tr><th scope="col">Formation</th><th scope="col">Tarif</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Développer un caractère islamique</th>
+                    <td>Gratuit</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Les Essentiels de l’Islam — Option 1</th>
+                    <td>300 €</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Les Essentiels de l’Islam — Option 2</th>
+                    <td>350 €</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="dashboard-actions"><button class="button button-secondary" type="button" disabled>Ajouter une formation</button> <a class="button button-secondary" href="../formations.html">Voir le catalogue</a></div>
+          </section>
+
+          <section class="dashboard-panel" id="classes" aria-labelledby="classes-titre">
+            <h2 id="classes-titre">Gestion des classes et des cours</h2>
+            <div class="dashboard-table" tabindex="0" role="region" aria-label="Affectations de démonstration">
+              <table>
+                <caption>Affectations de démonstration</caption>
+                <thead>
+                  <tr><th scope="col">Classe</th><th scope="col">Cours</th><th scope="col">Professeur</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Caractère islamique A</th>
+                    <td>Les bonnes habitudes</td>
+                    <td>Compte de démonstration</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Essentiels B</th>
+                    <td>Introduction au programme essentiel</td>
+                    <td>Compte de démonstration</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="dashboard-actions"><button class="button button-secondary" type="button" disabled>Créer une classe</button> <button class="button button-secondary" type="button" disabled>Ajouter un cours</button></div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer footer-bottom">
+      <p>Light of Knowledge Institute France · Maquette statique · Données fictives</p>
+    </footer>
+  </body>
+</html>

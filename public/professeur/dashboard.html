@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tableau de bord professeur | Light of Knowledge Institute France</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/dashboard.css" />
+  </head>
+
+  <body class="dashboard">
+    <a class="dashboard-skip" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <div class="header-container">
+        <a href="../index.html" class="site-logo-link">
+          <img src="../images/logo-transparent.png" alt="Light of Knowledge Institute, accueil" class="site-logo" />
+        </a>
+        <div class="dashboard-header-actions">
+          <a class="button button-secondary" href="../administrateur/dashboard.html">Espace administrateur</a>
+          <a class="navigation-link" href="../connexion.html">Déconnexion (maquette)</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenu" tabindex="-1">
+      <div class="page-header dashboard-banner">
+        <div class="section-container">
+          <p class="page-subtitle">Professeur</p>
+          <h1 class="page-title">Tableau de bord professeur</h1>
+          <p class="page-description">Planning et ressources de vos classes attribuées.</p>
+        </div>
+      </div>
+
+      <div class="section-container dashboard-layout">
+        <nav class="dashboard-nav" aria-label="Navigation de l’espace professeur">
+          <ul>
+            <li><a class="navigation-link" href="#vue-generale">Vue d’ensemble</a></li>
+            <li><a class="navigation-link" href="#classes">Mes classes</a></li>
+            <li><a class="navigation-link" href="#planning">Mon planning</a></li>
+            <li><a class="navigation-link" href="#cours">Mes cours</a></li>
+            <li><a class="navigation-link" href="#eleves">Mes élèves</a></li>
+            <li><a class="navigation-link" href="#ressources">Ressources pédagogiques</a></li>
+            <li><a class="navigation-link" href="#replays">Replays</a></li>
+          </ul>
+        </nav>
+
+        <div class="dashboard-content">
+          <section class="dashboard-panel" id="vue-generale" aria-labelledby="vue-generale-titre">
+            <h2 id="vue-generale-titre">Vue d’ensemble</h2>
+            <div class="dashboard-grid">
+              <article class="dashboard-card">
+                <h3>Classes attribuées</h3>
+                <p class="dashboard-stat">2</p>
+              </article>
+              <article class="dashboard-card">
+                <h3>Prochain cours</h3>
+                <p>Les bonnes habitudes · lundi à 18 h</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="classes" aria-labelledby="classes-titre">
+            <h2 id="classes-titre">Mes classes</h2>
+            <div class="dashboard-grid">
+              <article class="dashboard-card">
+                <h3>Caractère islamique A</h3>
+                <p>Développer un caractère islamique</p>
+              </article>
+              <article class="dashboard-card">
+                <h3>Essentiels B</h3>
+                <p>Les Essentiels de l’Islam</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="planning" aria-labelledby="planning-titre">
+            <h2 id="planning-titre">Mon planning</h2>
+            <div class="dashboard-table" tabindex="0" role="region" aria-label="Semaine type de démonstration">
+              <table>
+                <caption>Semaine type de démonstration</caption>
+                <thead>
+                  <tr><th scope="col">Horaire</th><th scope="col">Classe</th><th scope="col">Cours</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Lundi à 18 h</th>
+                    <td>Caractère islamique A</td>
+                    <td>Les bonnes habitudes</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Mercredi à 18 h</th>
+                    <td>Essentiels B</td>
+                    <td>Introduction au programme essentiel</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="cours" aria-labelledby="cours-titre">
+            <h2 id="cours-titre">Mes cours</h2>
+            <div class="dashboard-grid">
+              <article class="dashboard-card">
+                <h3>Les bonnes habitudes</h3>
+                <p>Caractère islamique A</p>
+              </article>
+              <article class="dashboard-card">
+                <h3>Introduction au programme essentiel</h3>
+                <p>Essentiels B</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="eleves" aria-labelledby="eleves-titre">
+            <h2 id="eleves-titre">Mes élèves</h2>
+            <div class="dashboard-table" tabindex="0" role="region" aria-label="Élèves des classes attribuées">
+              <table>
+                <caption>Élèves des classes attribuées</caption>
+                <thead>
+                  <tr><th scope="col">Élève</th><th scope="col">Classe</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Élève de démonstration A</th>
+                    <td>Caractère islamique A</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Élève de démonstration B</th>
+                    <td>Essentiels B</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="ressources" aria-labelledby="ressources-titre">
+            <h2 id="ressources-titre">Ressources pédagogiques</h2>
+            <p>Fiche « Les bonnes habitudes » · Caractère islamique A</p>
+            <button class="button button-secondary" type="button" disabled>Ajouter une ressource</button>
+          </section>
+
+          <section class="dashboard-panel" id="replays" aria-labelledby="replays-titre">
+            <h2 id="replays-titre">Replays</h2>
+            <p>Replay « Introduction au programme essentiel » · Essentiels B</p>
+            <button class="button button-secondary" type="button" disabled>Ajouter un replay</button>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer footer-bottom">
+      <p>Light of Knowledge Institute France · Maquette statique · Données fictives</p>
+    </footer>
+  </body>
+</html>

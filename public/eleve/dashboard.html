@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tableau de bord élève | Light of Knowledge Institute France</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/dashboard.css" />
+  </head>
+
+  <body class="dashboard">
+    <a class="dashboard-skip" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <div class="header-container">
+        <a href="../index.html" class="site-logo-link">
+          <img src="../images/logo-transparent.png" alt="Light of Knowledge Institute, accueil" class="site-logo" />
+        </a>
+        <div class="dashboard-header-actions">
+          <a class="navigation-link" href="../connexion.html">Déconnexion (maquette)</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenu" tabindex="-1">
+      <div class="page-header dashboard-banner">
+        <div class="section-container">
+          <p class="page-subtitle">Élève</p>
+          <h1 class="page-title">Tableau de bord élève</h1>
+          <p class="page-description">Formations, cours et ressources selon les accès de votre compte.</p>
+        </div>
+      </div>
+
+      <div class="section-container dashboard-layout">
+        <nav class="dashboard-nav" aria-label="Navigation de l’espace élève">
+          <ul>
+            <li><a class="navigation-link" href="#vue-generale">Vue d’ensemble</a></li>
+            <li><a class="navigation-link" href="#formations">Mes formations</a></li>
+            <li><a class="navigation-link" href="#cours">Mes cours</a></li>
+            <li><a class="navigation-link" href="#planning">Mon planning</a></li>
+            <li><a class="navigation-link" href="#ressources">Ressources pédagogiques</a></li>
+            <li><a class="navigation-link" href="#replays">Replays</a></li>
+            <li><a class="navigation-link" href="../formations.html">Catalogue des formations</a></li>
+            <li><a class="navigation-link" href="#profil">Mon profil</a></li>
+          </ul>
+        </nav>
+
+        <div class="dashboard-content">
+          <section class="dashboard-panel" id="vue-generale" aria-labelledby="vue-generale-titre">
+            <h2 id="vue-generale-titre">Vue d’ensemble</h2>
+            <p>Compare les accès de deux comptes élèves fictifs selon l’état de leurs inscriptions.</p>
+            <div class="dashboard-actions">
+              <a class="button button-secondary" href="#acces-gratuit">Voir l’espace gratuit</a>
+              <a class="button button-secondary" href="#acces-payant">Voir l’espace payant</a>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="formations" aria-labelledby="formations-titre">
+            <h2 id="formations-titre">Mes formations</h2>
+            <div class="dashboard-grid">
+              <!-- Les variantes partagent les mêmes rubriques. PHP affichera les accès du compte connecté. -->
+              <article class="dashboard-card dashboard-scenario" id="acces-gratuit">
+                <h3>Élève avec accès gratuit</h3>
+                <dl>
+                  <dt>Développer un caractère islamique</dt>
+                  <dd><span class="dashboard-status dashboard-status--available">Accessible · Gratuit</span></dd>
+                  <dt>Les Essentiels de l’Islam — Option 1 · 300 €</dt>
+                  <dd><span class="dashboard-status dashboard-status--pending">En attente</span> Accès payant fermé.</dd>
+                  <dt>Les Essentiels de l’Islam — Option 2 · 350 €</dt>
+                  <dd><span class="dashboard-status dashboard-status--closed">Sans inscription</span></dd>
+                </dl>
+              </article>
+
+              <article class="dashboard-card dashboard-scenario" id="acces-payant">
+                <h3>Élève avec accès payant</h3>
+                <dl>
+                  <dt>Développer un caractère islamique</dt>
+                  <dd><span class="dashboard-status dashboard-status--available">Accessible · Gratuit</span></dd>
+                  <dt>Les Essentiels de l’Islam — Option 1 · 300 €</dt>
+                  <dd><span class="dashboard-status dashboard-status--closed">Annulée</span> Le programme essentiel est accessible via l’option 2 validée.</dd>
+                  <dt>Les Essentiels de l’Islam — Option 2 · 350 €</dt>
+                  <dd><span class="dashboard-status dashboard-status--available">Validée</span> Programme essentiel et complément sur le Nikāḥ et le Ṭalāq.</dd>
+                </dl>
+              </article>
+            </div>
+            <p>Une option 1 validée ouvre le programme essentiel et le cours gratuit. Une option 2 validée inclut ces accès et le complément sur le Nikāḥ et le Ṭalāq.</p>
+            <a class="button button-secondary" href="../formations.html">Voir le catalogue des formations</a>
+          </section>
+
+          <section class="dashboard-panel" id="cours" aria-labelledby="cours-titre">
+            <h2 id="cours-titre">Mes cours</h2>
+            <div class="dashboard-table" tabindex="0" role="region" aria-label="Accès aux cours selon le scénario">
+              <table>
+                <caption>Accès aux cours selon le scénario</caption>
+                <thead>
+                  <tr><th scope="col">Cours</th><th scope="col">Accès gratuit</th><th scope="col">Option 2 validée</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Développer un caractère islamique</th>
+                    <td><span class="dashboard-status dashboard-status--available">Accessible</span></td>
+                    <td><span class="dashboard-status dashboard-status--available">Accessible</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Programme essentiel</th>
+                    <td><span class="dashboard-status dashboard-status--closed">Accès fermé</span></td>
+                    <td><span class="dashboard-status dashboard-status--available">Accessible</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Nikāḥ et Ṭalāq</th>
+                    <td><span class="dashboard-status dashboard-status--closed">Accès fermé</span></td>
+                    <td><span class="dashboard-status dashboard-status--available">Accessible</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="planning" aria-labelledby="planning-titre">
+            <h2 id="planning-titre">Mon planning</h2>
+            <p>Exemple pour le compte avec une option 2 validée. Aucun créneau de démonstration pour le compte avec accès gratuit.</p>
+            <div class="dashboard-table" tabindex="0" role="region" aria-label="Créneaux de démonstration">
+              <table>
+                <caption>Créneaux de démonstration</caption>
+                <thead>
+                  <tr><th scope="col">Horaire</th><th scope="col">Cours</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Mercredi à 18 h</th>
+                    <td>Programme essentiel</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Samedi à 10 h</th>
+                    <td>Nikāḥ et Ṭalāq</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="ressources" aria-labelledby="ressources-titre">
+            <h2 id="ressources-titre">Ressources pédagogiques</h2>
+            <div class="dashboard-grid">
+              <article class="dashboard-card">
+                <h3>Fiche « Les bonnes habitudes »</h3>
+                <p><span class="dashboard-status dashboard-status--available">Accès gratuit</span></p><button class="button button-secondary" type="button" disabled>Consulter la fiche</button>
+              </article>
+              <article class="dashboard-card">
+                <h3>Support du programme essentiel</h3>
+                <p><span class="dashboard-status dashboard-status--available">Accès avec option validée</span></p><button class="button button-secondary" type="button" disabled>Consulter le support</button>
+              </article>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="replays" aria-labelledby="replays-titre">
+            <h2 id="replays-titre">Replays</h2>
+            <div class="dashboard-grid">
+              <article class="dashboard-card">
+                <h3>Introduction au caractère islamique</h3>
+                <p><span class="dashboard-status dashboard-status--available">Accès gratuit</span></p><button class="button button-secondary" type="button" disabled>Regarder le replay</button>
+              </article>
+              <article class="dashboard-card">
+                <h3>Introduction au Nikāḥ et au Ṭalāq</h3>
+                <p><span class="dashboard-status dashboard-status--available">Accès avec option 2 validée</span></p><button class="button button-secondary" type="button" disabled>Regarder le replay</button>
+              </article>
+            </div>
+          </section>
+
+          <section class="dashboard-panel" id="profil" aria-labelledby="profil-titre">
+            <h2 id="profil-titre">Mon profil</h2>
+            <dl>
+              <dt>Compte</dt>
+              <dd>Élève de démonstration</dd>
+              <dt>Rôle</dt>
+              <dd>Élève</dd>
+            </dl>
+            <button class="button button-secondary" type="button" disabled>Modifier mon profil</button>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer footer-bottom">
+      <p>Light of Knowledge Institute France · Maquette statique · Données fictives</p>
+    </footer>
+  </body>
+</html>
